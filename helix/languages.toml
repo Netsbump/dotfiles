@@ -55,3 +55,9 @@ name = "markdown"
 language-servers = ["ltex-ls-plus"]
 formatter = { command = "prettier", args = ["--parser", "markdown", "--prose-wrap", "always", "--print-width", "110"] }
 auto-format = true
+
+# C# / .NET
+[[language]]
+name = "c-sharp"
+language-servers = ["roslyn-language-server"]
+auto-format = true
