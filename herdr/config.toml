@@ -1,7 +1,7 @@
 onboarding = false
 
 [theme]
-name = "catppuccin"
+name = "one-dark"
 
 # Herdr user config
 
@@ -10,18 +10,21 @@ name = "catppuccin"
 key = "prefix+ctrl+g"
 type = "plugin_action"
 command = "persiyanov.reviewr.toggle"
+description = "open reviewr plugin"
 
 # Open the git-aware file viewer in a split pane.
 [[keys.command]]
 key = "prefix+f"
 type = "shell"
 command = "herdr plugin action invoke open-file-viewer --plugin herdr-file-viewer"
+description = "open git-diff viewer"
 
 # Open the git-aware file viewer in its own tab.
 [[keys.command]]
 key = "prefix+shift+f"
 type = "shell"
 command = "herdr plugin action invoke open-file-viewer-tab --plugin herdr-file-viewer"
+description = "open git-diff viewer in tab"
 
 [ui.sound]
 enabled = true
